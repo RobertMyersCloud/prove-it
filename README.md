@@ -4,6 +4,8 @@ This repository is the network foundation for my work in **security operations a
 
 You can't spot abnormal traffic until you know what normal looks like. Each project here builds part of a real network on my own lab range, tests it, and reads the result at the packet level, so that later detection and investigation work starts from a baseline I've actually proven.
 
+The Active Directory domain that runs on this network is documented in [ad-infrastructure-lab](https://github.com/RobertMyersCloud/ad-infrastructure-lab).
+
 ## What This Covers
 
 - Ethernet, ARP, TCP/UDP, DNS, and HTTP/TLS at the packet level
